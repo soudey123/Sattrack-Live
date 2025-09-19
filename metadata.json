@@ -1,0 +1,5 @@
+{
+  "name": "SatTrack Live",
+  "description": "An app that helps you with real-time satellite tracking, flyby timers, and alerts for when various satellites, including Starlink, will be visible from your location.",
+  "requestFramePermissions": []
+}
